@@ -1,5 +1,31 @@
 #!/bin/bash
 # ==============================================================================
+#        _ __  __ _____   _____
+#       | |  \/  |  __ \ / ____|
+#       | | \  / | |  | | |
+#   _   | | |\/| | |  | | |
+#  | |__| | |  | | |__| | |____
+#   \____/|_|  |_|_____/ \_____|
+#
+#  JMDC Consulting and Technology  |  jmdc.com.br
+#  JMDC CoreOS: provisionamento base para Debian 13
+# ==============================================================================
+
+cat << 'JMDC_ARTE'
+
+      _ __  __ _____   _____
+     | |  \/  |  __ \ / ____|
+     | | \  / | |  | | |
+ _   | | |\/| | |  | | |
+| |__| | |  | | |__| | |____
+ \____/|_|  |_|_____/ \_____|
+
+ JMDC Consulting and Technology  |  jmdc.com.br
+ JMDC CoreOS: provisionamento base para Debian 13
+
+JMDC_ARTE
+
+# ==============================================================================
 # JMDC CoreOS - Provisionamento Base (Padrão Ouro Full-Stack)
 # Autor: JMDC Consulting and Technology
 # ==============================================================================
